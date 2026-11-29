@@ -1,0 +1,10 @@
+ablation,metric,candidate_minus_control,better_direction,unit,origin,source_artifact
+Boundary,wrinkle_dice,0.001166912374862883,higher,unitless,COPIED_FROZEN_DELTA,outputs/boundary_loss_ablation/summaries/boundary_loss_results.json
+Boundary,boundary_f1_2px,-0.000774569418661275,higher,unitless,COPIED_FROZEN_DELTA,outputs/boundary_loss_ablation/summaries/boundary_loss_results.json
+Boundary,hd95,-1.4623070074540436,lower,px,COPIED_FROZEN_DELTA,outputs/boundary_loss_ablation/summaries/boundary_loss_results.json
+Wavelet,wrinkle_dice,-0.020013874871125048,higher,unitless,COPIED_FROZEN_DELTA,outputs/wavelet_frequency_ablation/wavelet_ablation_results.json
+Wavelet,boundary_f1_2px,-0.02386493116939381,higher,unitless,COPIED_FROZEN_DELTA,outputs/wavelet_frequency_ablation/wavelet_ablation_results.json
+Wavelet,hd95,-1.4274259355375065,lower,px,COPIED_FROZEN_DELTA,outputs/wavelet_frequency_ablation/wavelet_ablation_results.json
+Landmark,wrinkle_dice,-0.005507163871118381,higher,unitless,COPIED_FROZEN_DELTA,outputs/landmark_roi_ablation/landmark_roi_ablation_results.json
+Landmark,boundary_f1_2px,-0.0008629484941627963,higher,unitless,COPIED_FROZEN_DELTA,outputs/landmark_roi_ablation/landmark_roi_ablation_results.json
+Landmark,hd95,5.123590699258401,lower,px,COPIED_FROZEN_DELTA,outputs/landmark_roi_ablation/landmark_roi_ablation_results.json

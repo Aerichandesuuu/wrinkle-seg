@@ -1,0 +1,9 @@
+model_name: unet
+enabled: true
+resolution: 512
+normalization: zero_one
+learning_rate: 0.0001
+pretraining: scratch
+pooled_bn_policy: native
+seed: 42
+protocol_hash: 2c60feb71e3643d887e7fe747cf641cf929c19b69fead0883482122e1d9f35be

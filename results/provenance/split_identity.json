@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "counts": {
+    "train": 800,
+    "val": 100,
+    "test": 100
+  },
+  "sha256": {
+    "train": "5984fec5c1e7c5221162f7ef69a17e44566fc3b132156166f63274bd891c5b98",
+    "val": "fb761bbf15d4d491972ab62c5daa689ede23b5c818e36568c881737ce4ec8d29",
+    "test": "d779880dbb57299ba8394fd5734f8fc041b8d755e4109cb6e04a96429d6c0036"
+  },
+  "ids_bundled": false,
+  "publication_status": "REVIEW_REQUIRED",
+  "subject_disjoint": "UNVERIFIED"
+}

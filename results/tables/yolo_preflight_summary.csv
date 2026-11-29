@@ -1,0 +1,13 @@
+item,value,requirement_or_scope
+Role,SECONDARY_INSTANCE_SEGMENTATION_CANDIDATE,Not in main semantic ranking
+Original GT,BINARY_SEMANTIC,Not true instance annotations
+Derived GT,PSEUDO_INSTANCES_FROM8_CONNECTED_COMPONENTS,No GT morphology/repair
+Loader decoded,900,900/900 PASS
+Mean retention,0.9399321237593943,>=0.98 required
+Median retention,0.9424068222057869,>=0.99 required
+Mean round-trip Dice,0.9422512833297494,>=0.98 required
+Images losing all positive GT,0,0 required
+Encoding,FAIL,PSEUDO_INSTANCE_ENCODING_NOT_READY
+Full training,NO,Not performed
+Model accuracy conclusion,NONE,Not assessed
+Hardware conclusion,NONE,Feasibility not assessed

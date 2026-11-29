@@ -1,0 +1,3 @@
+# Historical benchmark scope
+**RESEARCH_EXECUTION_NOT_YET_PORTABLE.** Included configs and metric definitions describe the original RGB512 comparison. This source candidate does not include or advertise historical full-run/preflight/worker/completion queues. Their Windows msvcrt locks, package-source absolute hashes, private exports, seals, external pretrained assets and permissions need a separate authorized port.
+YOLOv8x-Seg is a secondary instance-segmentation preflight only. Binary semantic GT was converted into pseudo-instances; native decoding900/900 passed but mask fidelity failed the frozen gates. No full YOLO training occurred. Do not turn that into model accuracy or GPU feasibility evidence. Optional requirements do not imply portable execution.

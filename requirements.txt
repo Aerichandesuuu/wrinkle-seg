@@ -1,0 +1,12 @@
+# Application profile, Python 3.10.20. Matches observed versions, not a clean-install lock.
+# Install the appropriate official Torch CUDA build first; see README.
+torch==2.5.1
+torchvision==0.20.1
+numpy==2.0.1
+Pillow==12.1.1
+opencv-python==4.13.0.92
+pandas==2.3.3
+scipy==1.15.3
+PyYAML==6.0.3
+tqdm==4.67.3
+streamlit==1.57.0

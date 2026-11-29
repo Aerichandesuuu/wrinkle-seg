@@ -1,0 +1,2 @@
+# Compatibility entry for the complete application profile.
+-r requirements.txt

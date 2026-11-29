@@ -1,0 +1,3 @@
+condition,test_dice_mean,test_dice_sd_ddof1,test_iou_mean,test_iou_sd_ddof1,seeds,n,paired_dice_wins,scope
+baseline,0.6036426350523156,0.007641858685148788,0.4323267893209158,0.007863521622332057,42;7;21,3,0,1024 paired loss comparison; seed42 reused historically
+weighted_ce_dice,0.6172933591695072,0.001474402350517498,0.4464395099375164,0.001542269474340531,42;7;21,3,3,1024 paired loss comparison; seed42 reused historically

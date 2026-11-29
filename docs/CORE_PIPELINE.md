@@ -1,0 +1,4 @@
+# Application data flow
+`app.py → ui/service.py → src/inference/single_image.py → file-integrity gate → P2 parser standardization or prestandardized input → U-Net → whole-face/ROI measurements → fixed WBAL → display/export`.
+Source modules for U-Net, normalization, ROI definitions, skeleton/whole-face measurements and checkpoint restore retain original mathematical behavior. Release changes configure paths, validate portable source hashes, support an ID-free frozen reference schema and isolate runtime files. No architecture, threshold, preprocessing recipe or reference values change.
+Dataset/research flow is distinct: `official acquisition → CSV mapping → deterministic skin/nose masking → validation → approved frozen split → Dataset/DataLoader → U-Net/loss`. Training orchestration is not included as a portable runnable claim. The final application checkpoint is an external preexisting Phase5 artifact.

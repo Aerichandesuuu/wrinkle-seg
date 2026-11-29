@@ -1,0 +1,26 @@
+{
+  "application_checkpoint": {
+    "role": "Phase5 U-Net RGB1024, Weighted CE + Dice",
+    "env": "WRINKLE_CHECKPOINT",
+    "bytes": 207283160,
+    "sha256": "b4c4e066c48547f05bf3069cf56eebc62355e5a05b3ae91b8fca6e7507b38dce",
+    "distribution": "REVIEW_REQUIRED; user-supplied, not bundled"
+  },
+  "parser_checkpoint": {
+    "env": "WRINKLE_PARSER_CHECKPOINT",
+    "sha256": "468e13ca13a9b43cc0881a9f99083a430e9c0a38abd935431d1c28ee94b26567",
+    "distribution": "REVIEW_REQUIRED; not bundled"
+  },
+  "wbal_reference": {
+    "env": "WRINKLE_WBAL_REFERENCE",
+    "rows": 100,
+    "columns": [
+      "pred_density",
+      "pred_skeleton_length"
+    ],
+    "accepted_original_sha256": "e5551de0b0ebac81a10fc325d5a70ab8eb0f3829d6f791389450f4884a65333f",
+    "accepted_minimal_sha256": "ae4f2a6ae3f11f5ec36bd936e92b2be0126d285d6b3483a1b0ea289dd4c30270",
+    "distribution": "REVIEW_REQUIRED; no face-derived reference values included"
+  },
+  "notes": "Hashes identify required artifacts. They do not grant access or redistribution permission. No downloader is included for model assets."
+}

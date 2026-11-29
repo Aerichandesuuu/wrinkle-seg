@@ -1,0 +1,11 @@
+component,definition
+Name,Relative Wrinkle-Based Aging Level
+Reference,100 frozen Phase9 FFHQ model predictions
+Density percentile,Empirical midrank of predicted whole-face density
+Skeleton percentile,Empirical midrank of predicted skeleton length
+Percentile formula,100*(count(reference<value)+0.5*count(reference==value))/n
+Combination,Unweighted mean of the two percentiles
+Grades,"0:[0,25);1:[25,50);2:[50,75);3:[75,100]"
+Area,Reported only;excluded from grade
+ROI,Interpretation only;excluded from grade
+Scientific boundary,"Not chronological/biological age,clinical severity,diagnosis,Glogau,Lemperle or WSRS"

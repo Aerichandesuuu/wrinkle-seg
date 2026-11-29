@@ -1,0 +1,24 @@
+{
+  "upstream": "https://github.com/zllrunning/face-parsing.PyTorch",
+  "revision": "d2e684cf1588b46145635e8fe7bcc29544e5537e",
+  "license": "MIT, Copyright 2019 zll; retained in third_party/face_parsing_pytorch/LICENSE",
+  "files_sha256": {
+    "model.py": "9322ed99ae5539bc8f2f404be744dbedc976198d1d04fda93573a43c713a10e0",
+    "resnet.py": "3f4c136303b332733f1226902e066acc3cdcd0af6bb963a7a064bc76f90c1ca7",
+    "LICENSE": "69cbe123bddc6c22ef171e83226f2bfd1dbc158853074ff0aa398bfce4332aa4",
+    "README.md": "a2f05b484bf9abe8d6462f21bc50c30cffe3ad876dd008a779f61086e1f566fb"
+  },
+  "weights_bundled": false,
+  "nested_git_required": false,
+  "source_distribution": "External pinned source required for external-photo mode; executable files/upstream demo README not bundled in RC1",
+  "bundled_files": [
+    "LICENSE"
+  ],
+  "required_external_files": [
+    "model.py",
+    "resnet.py",
+    "LICENSE",
+    "README.md"
+  ],
+  "guard_policy": "All four original hashes remain mandatory; no application guard changed"
+}

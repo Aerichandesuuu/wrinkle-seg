@@ -1,0 +1,14 @@
+item,value,unit,scope
+Supervised images,1000,images,Canonical supervised subset
+Original RGB width,1024,px,1024x1024
+Manual wrinkle masks,1000,masks,binary1024x1024
+Face parsing maps,1000,maps,512x512 integer labels
+Train,800,images,frozen split
+Validation,100,images,frozen split
+Test,100,images,fixed reused test
+Split seed,42,seed,image-level
+Subject-disjoint,UNVERIFIED,status,No identity grouping or inferred identities
+Train foreground fraction,0.006679521799087524,fraction,Stored Phase4 train1024 summary
+Train foreground percentage,0.6679521799087524,percent,DERIVED_FROM_FROZEN_RESULTS D_FG_PERCENT
+Background:foreground ratio,148.71131618083916,:1,Stored Phase4 train1024 summary
+License,LICENSE_REVIEW_REQUIRED,status,No blanket image/annotation/redistribution license asserted

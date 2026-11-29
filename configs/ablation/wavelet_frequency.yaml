@@ -1,0 +1,138 @@
+enabled: true
+model_name: frequency_unet
+candidate_name: Wavelet-enhanced early-fusion U-Net
+purpose: technical_preflight_only
+input_channels: 6
+resolution: 512
+num_classes: 2
+channel_order:
+- R
+- G
+- B
+- LH
+- HL
+- HH
+channel_order_hash: f4f43ca20d5968486d1921f099281a76302998f6ac36b778f97489bf9325ab8e
+wavelet_specification:
+  implementation_version: signed_luminance_dwt_early_fusion_v1
+  library: PyWavelets
+  library_version: 1.8.0
+  wavelet: haar
+  level: 1
+  mode: periodization
+  axes:
+  - 0
+  - 1
+  source: canonical RGB resized512, float32 zero_one, no additional RGB resize
+  luminance_formula: Y=0.299*R+0.587*G+0.114*B; left-associative float32 tensor arithmetic
+  native_shape:
+  - 256
+  - 256
+  output_shape:
+  - 3
+  - 512
+  - 512
+  coefficient_order:
+  - LH
+  - HL
+  - HH
+  semantics:
+    LH:
+      pywt: cH
+      detail_axis: 0
+      filter_axes:
+      - d
+      - a
+      image_response: horizontal line / row variation
+    HL:
+      pywt: cV
+      detail_axis: 1
+      filter_axes:
+      - a
+      - d
+      image_response: vertical line / column variation
+    HH:
+      pywt: cD
+      filter_axes:
+      - d
+      - d
+      image_response: diagonal/mixed variation
+  naming_note: PyWavelets published mosaic labels cH(LH), cV(HL); names are not row/column
+    filter-order abbreviations.
+  upsample:
+    mode: bilinear
+    align_corners: false
+    size:
+    - 512
+    - 512
+    dtype: float32
+  signed: true
+  absolute_value: false
+  LL_in_model: false
+  clipping: NONE
+  normalization_version: train_global_population_zscore_after_bilinear_v1
+  statistics_grid: after bilinear upsample, before zscore
+  channel_order:
+  - R
+  - G
+  - B
+  - LH
+  - HL
+  - HH
+  references:
+  - https://pywavelets.readthedocs.io/en/v1.8.0/ref/2d-dwt-and-idwt.html
+  - https://pypi.org/project/PyWavelets/1.8.0/
+RGB_normalization: zero_one
+frequency_normalization_version: train_global_population_zscore_after_bilinear_v1
+statistics_path: outputs/frequency_stream_preflight/wavelet_train_statistics.json
+statistics_sha256: 7f5be4c08c4800abbf96c6492a8022581fd8d0fb2dbe463974efe1734320d461
+cache_manifest_path: outputs/frequency_stream_preflight/wavelet_cache/manifest.json
+cache_manifest_sha256: ba897a9a5287afaff0a2c9a563752cc18491d3af7fc8db0c54e4b4a6c84d57f9
+planned_seeds:
+- 42
+- 7
+- 21
+seed: 42
+parent_protocol_hash: 2c60feb71e3643d887e7fe747cf641cf929c19b69fead0883482122e1d9f35be
+frequency_preflight_protocol_hash: dd5d1079a4e3d8d487e22bdb37c50facc58942e20bd46e648c0cdf440665d02f
+training:
+  optimizer:
+    name: AdamW
+    betas:
+    - 0.9
+    - 0.999
+    eps: 1.0e-08
+    weight_decay: 0.0001
+    scheduler: null
+  learning_rate: 0.0001
+  physical_batch: 1
+  gradient_accumulation: 4
+  amp:
+    autocast: cuda FP16
+    scaler_init_scale: 128
+    dice_dtype: float32
+  loss:
+    implementation: WeightedCrossEntropyDiceLoss
+    ce_weight: 1
+    dice_weight: 1
+    smooth: 1
+    dice_classes:
+    - 0
+    - 1
+  class_pixel_counts:
+  - 208314256
+  - 1400944
+  max_epochs: 40
+  early_stopping_patience: 10
+  checkpoint_selection: highest global validation wrinkle Dice, earliest exact tie
+  augmentation: false
+  scheduler: null
+  RGB_normalization: zero_one
+  source_geometry:
+  - 1024
+  - 1024
+  RGB_resize: Pillow BILINEAR to512
+  GT_resize: Pillow NEAREST to512
+  test_policy: fixed reused test; future access only after separately authorized final
+    ablation freeze
+mini_checkpoint_may_initialize_full_candidate: false

@@ -1,0 +1,9 @@
+context,stage,geometry,operation,labels
+Dataset/application1024 lineage,Original RGB,1024x1024 RGB,Read unchanged FFHQ source,N/A
+Dataset deterministic masking,Parsing labels,512x512 integer ->1024 nearest only,In-memory integer cast; retain skin1 or nose10,1|10
+Dataset deterministic masking,Masked RGB,1024x1024,Preserve RGB inside support; zero outside,No GT alteration
+Canonical external application,P2 support,"Aspect-preserving bilinear RGB resize,centered black pad1024; nearest support",Pinned parser on external face input; labels1|10 support,No landmark alignment
+Canonical application,Tensor,"[1,3,1024,1024]","RGB float/255 in[0,1]",No augmentation or enhancement
+Main architecture research,Common research geometry,RGB512 BILINEAR;GT512 NEAREST,Model-specific zero_one/ImageNet numerical normalization,Same binary semantic GT content
+Research-only Wavelet,Frequency channels,"Tested Haar level1 signed high-frequency channels,512 early fusion",Not promoted,Not in application
+Research-only Landmark,Similarity normalization,Orientation/global dense scale/position; common512 crop,NO_IMPROVEMENT;not promoted,Not in application

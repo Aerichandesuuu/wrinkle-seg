@@ -1,0 +1,68 @@
+purpose: full_ablation_not_authorized_in_preflight
+enabled: false
+condition: landmark
+preflight_readiness: NOT_READY_FACE_SCALE_VARIABILITY_GATE
+parent_protocol_hash: 2c60feb71e3643d887e7fe747cf641cf929c19b69fead0883482122e1d9f35be
+landmark_roi_preflight_protocol_hash: 6cf4396e525679945942a4a7eafca43f0536e93ca6446fa4c7c3cf00a2e1ee35
+planned_seeds:
+- 42
+- 7
+- 21
+model:
+  class: src.models.unet.UNet
+  input_channels: 3
+  num_classes: 2
+  base_channels: 64
+  bilinear: true
+  parameter_count: 17263042
+  initialization: scratch, same canonical policy
+training:
+  optimizer:
+    name: AdamW
+    betas:
+    - 0.9
+    - 0.999
+    eps: 1.0e-08
+    weight_decay: 0.0001
+    scheduler: null
+  learning_rate: 0.0001
+  physical_batch: 1
+  gradient_accumulation: 4
+  amp:
+    autocast: cuda FP16
+    scaler_init_scale: 128
+    dice_dtype: float32
+  max_epochs: 40
+  early_stopping_patience: 10
+  min_delta: 0
+  selection: highest global validation wrinkle Dice; earliest exact tie
+  augmentation: false
+  scheduler: null
+loss_policy:
+  implementation: WeightedCrossEntropyDiceLoss
+  ce_weight: 1
+  dice_weight: 1
+  smooth: 1
+  parent_class_pixel_counts:
+  - 208314256
+  - 1400944
+  exact_class_weights_float32:
+  - 0.15158310532569885
+  - 1.8484169244766235
+  exact_parent_weights_reused_both_conditions: true
+  condition_specific_weights: false
+  transformed_TRAIN_counts_descriptive:
+    manual:
+      foreground: 1554163
+      background: 208161037
+    landmark:
+      foreground: 1619157
+      background: 208096043
+  why: Same semantic labels; one shared original-TRAIN loss definition isolates geometry.
+    No condition-specific weighting confound.
+RGB_normalization: zero_one
+cache_manifest_path: outputs/landmark_roi_preflight/cache/manifest.json
+cache_manifest_sha256: 9593f53b97fa7b3fcd7399419a94fea603b4aa753db774d2bfff3127e941564a
+protocol_path: outputs/landmark_roi_preflight/protocol_final.json
+control_reuse: RETRAIN_REQUIRED
+full_ablation_authorized: false

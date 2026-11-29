@@ -1,0 +1,4 @@
+role,model,resolution_px,checkpoint,test_dice_mean,test_dice_sd_ddof1,n_seeds,purpose
+Historical baseline,Phase3 U-Net,1024,checkpoints/phase03_unet_baseline/best_model.pth,0.5990985118580896,,1,Baseline
+Canonical application,Phase5 U-Net,1024,checkpoints/phase05_loss_ablation/full/weighted_ce_dice/best_model.pth,0.6187390998982,,1,GUI/inference;seed42 epoch16
+Research benchmark winner,Benchmark U-Net,512,Frozen research bests for seeds42/7/21,0.6067291333498366,0.002600256442739703,3,Architecture comparison;no implicit GUI replacement

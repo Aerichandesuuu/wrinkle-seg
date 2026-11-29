@@ -1,0 +1,3 @@
+phase,model,resolution_px,seed,loss,best_epoch,validation_dice,test_dice,test_iou,test_precision,test_recall,checkpoint,role
+Phase3,U-Net,1024,42,CE + Dice,20,0.6105195796595163,0.5990985118580896,0.4276521346641623,0.5627006032441974,0.6405308151843093,checkpoints/phase03_unet_baseline/best_model.pth,Historical baseline
+Phase5 selected,U-Net,1024,42,Weighted CE + Dice,16,0.6294028957619562,0.6187390998982,0.44795237442296265,0.6046175675258845,0.6335360565398435,checkpoints/phase05_loss_ablation/full/weighted_ce_dice/best_model.pth,Canonical application reference

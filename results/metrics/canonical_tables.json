@@ -1,0 +1,1060 @@
+{
+  "representation": "Exact original CSV strings in JSON; no rounding, aggregation or metric recomputation",
+  "tables": {
+    "ablation_controls_candidates.csv": {
+      "source_sha256": "9f3e0ffb7b858852262f4b2348d2aeeefa9a8188668f84838df8265c622396ee",
+      "rows": [
+        {
+          "ablation": "Boundary",
+          "condition": "control",
+          "seeds": "42;7;21",
+          "n": "3",
+          "integrity_status": "PARTIAL_BOUNDARY_LOSS_ABLATION",
+          "scientific_conclusion": "MIXED_RESULT",
+          "wrinkle_dice_mean": "0.6067291333498366",
+          "wrinkle_dice_sd_ddof1": "0.002600256442739703",
+          "wrinkle_iou_mean": "0.4354743845742478",
+          "wrinkle_iou_sd_ddof1": "0.0026765729035830863",
+          "hd95_mean": "54.68146948509851",
+          "hd95_sd_ddof1": "2.419207160008108",
+          "boundary_f1_2px_mean": "0.7240051845685546",
+          "boundary_f1_2px_sd_ddof1": "0.0013872633719376828",
+          "precision_mean": "0.6088116814360152",
+          "precision_sd_ddof1": "0.016925252311748597",
+          "recall_mean": "0.6054186023950934",
+          "recall_sd_ddof1": "0.020454178672862484"
+        },
+        {
+          "ablation": "Boundary",
+          "condition": "boundary",
+          "seeds": "42;7;21",
+          "n": "3",
+          "integrity_status": "PARTIAL_BOUNDARY_LOSS_ABLATION",
+          "scientific_conclusion": "MIXED_RESULT",
+          "wrinkle_dice_mean": "0.6078960457246995",
+          "wrinkle_dice_sd_ddof1": "0.00382259905492932",
+          "wrinkle_iou_mean": "0.43668155175822065",
+          "wrinkle_iou_sd_ddof1": "0.00395120065920335",
+          "hd95_mean": "53.21916247764447",
+          "hd95_sd_ddof1": "1.2531104832727649",
+          "boundary_f1_2px_mean": "0.7232306151498933",
+          "boundary_f1_2px_sd_ddof1": "0.011752691035215604",
+          "precision_mean": "0.6058627489174896",
+          "precision_sd_ddof1": "0.02634101134009857",
+          "recall_mean": "0.6110362569569451",
+          "recall_sd_ddof1": "0.01822650534905328"
+        },
+        {
+          "ablation": "Wavelet",
+          "condition": "RGB-only",
+          "seeds": "42;7;21",
+          "n": "3",
+          "integrity_status": "PASS_WAVELET_FREQUENCY_ABLATION",
+          "scientific_conclusion": "MIXED_RESULT",
+          "wrinkle_dice_mean": "0.6067291333498366",
+          "wrinkle_dice_sd_ddof1": "0.002600256442739703",
+          "wrinkle_iou_mean": "0.4354743845742478",
+          "wrinkle_iou_sd_ddof1": "0.0026765729035830863",
+          "hd95_mean": "54.68146948509851",
+          "hd95_sd_ddof1": "2.419207160008108",
+          "boundary_f1_2px_mean": "0.7240051845685546",
+          "boundary_f1_2px_sd_ddof1": "0.0013872633719376828",
+          "precision_mean": "0.6088116814360152",
+          "precision_sd_ddof1": "0.016925252311748597",
+          "recall_mean": "0.6054186023950934",
+          "recall_sd_ddof1": "0.020454178672862484"
+        },
+        {
+          "ablation": "Wavelet",
+          "condition": "RGB + Wavelet",
+          "seeds": "42;7;21",
+          "n": "3",
+          "integrity_status": "PASS_WAVELET_FREQUENCY_ABLATION",
+          "scientific_conclusion": "MIXED_RESULT",
+          "wrinkle_dice_mean": "0.5867152584787115",
+          "wrinkle_dice_sd_ddof1": "0.003158781610568991",
+          "wrinkle_iou_mean": "0.4151477124312349",
+          "wrinkle_iou_sd_ddof1": "0.0031668752676361584",
+          "hd95_mean": "53.254043549561004",
+          "hd95_sd_ddof1": "2.934924912034885",
+          "boundary_f1_2px_mean": "0.7001402533991608",
+          "boundary_f1_2px_sd_ddof1": "0.003944150668114396",
+          "precision_mean": "0.5689030465996652",
+          "precision_sd_ddof1": "0.023109229207945614",
+          "recall_mean": "0.607206119596578",
+          "recall_sd_ddof1": "0.027450653973980783"
+        },
+        {
+          "ablation": "Landmark",
+          "condition": "manual",
+          "seeds": "42;7;21",
+          "n": "3",
+          "integrity_status": "PASS_LANDMARK_NORMALIZED_ROI_ABLATION",
+          "scientific_conclusion": "NO_IMPROVEMENT",
+          "wrinkle_dice_mean": "0.606386800751465",
+          "wrinkle_dice_sd_ddof1": "0.005187749362053867",
+          "wrinkle_iou_mean": "0.4351317085876491",
+          "wrinkle_iou_sd_ddof1": "0.00534676490436463",
+          "hd95_mean": "53.71925481257397",
+          "hd95_sd_ddof1": "5.096917791352611",
+          "boundary_f1_2px_mean": "0.7100054830373242",
+          "boundary_f1_2px_sd_ddof1": "0.00817503981311234",
+          "precision_mean": "0.5934963765355828",
+          "precision_sd_ddof1": "0.006853167962617773",
+          "recall_mean": "0.6201805355824167",
+          "recall_sd_ddof1": "0.017780589702054612"
+        },
+        {
+          "ablation": "Landmark",
+          "condition": "landmark",
+          "seeds": "42;7;21",
+          "n": "3",
+          "integrity_status": "PASS_LANDMARK_NORMALIZED_ROI_ABLATION",
+          "scientific_conclusion": "NO_IMPROVEMENT",
+          "wrinkle_dice_mean": "0.6008796368803466",
+          "wrinkle_dice_sd_ddof1": "0.0032789486596204744",
+          "wrinkle_iou_mean": "0.4294748226737838",
+          "wrinkle_iou_sd_ddof1": "0.003354567581874829",
+          "hd95_mean": "58.84284551183237",
+          "hd95_sd_ddof1": "2.10492707135388",
+          "boundary_f1_2px_mean": "0.7091425345431615",
+          "boundary_f1_2px_sd_ddof1": "0.00284844023955101",
+          "precision_mean": "0.592337538577627",
+          "precision_sd_ddof1": "0.00514367941417796",
+          "recall_mean": "0.60983808265586",
+          "recall_sd_ddof1": "0.012126251156154405"
+        }
+      ]
+    },
+    "ablation_deltas.csv": {
+      "source_sha256": "caf3f4c133d9fd3e1e6abf9bc8be03f9fa39f7c2940083109ffbd618b56e23ba",
+      "rows": [
+        {
+          "ablation": "Boundary",
+          "metric": "wrinkle_dice",
+          "candidate_minus_control": "0.001166912374862883",
+          "better_direction": "higher",
+          "unit": "unitless",
+          "origin": "COPIED_FROZEN_DELTA",
+          "source_artifact": "outputs/boundary_loss_ablation/summaries/boundary_loss_results.json"
+        },
+        {
+          "ablation": "Boundary",
+          "metric": "boundary_f1_2px",
+          "candidate_minus_control": "-0.000774569418661275",
+          "better_direction": "higher",
+          "unit": "unitless",
+          "origin": "COPIED_FROZEN_DELTA",
+          "source_artifact": "outputs/boundary_loss_ablation/summaries/boundary_loss_results.json"
+        },
+        {
+          "ablation": "Boundary",
+          "metric": "hd95",
+          "candidate_minus_control": "-1.4623070074540436",
+          "better_direction": "lower",
+          "unit": "px",
+          "origin": "COPIED_FROZEN_DELTA",
+          "source_artifact": "outputs/boundary_loss_ablation/summaries/boundary_loss_results.json"
+        },
+        {
+          "ablation": "Wavelet",
+          "metric": "wrinkle_dice",
+          "candidate_minus_control": "-0.020013874871125048",
+          "better_direction": "higher",
+          "unit": "unitless",
+          "origin": "COPIED_FROZEN_DELTA",
+          "source_artifact": "outputs/wavelet_frequency_ablation/wavelet_ablation_results.json"
+        },
+        {
+          "ablation": "Wavelet",
+          "metric": "boundary_f1_2px",
+          "candidate_minus_control": "-0.02386493116939381",
+          "better_direction": "higher",
+          "unit": "unitless",
+          "origin": "COPIED_FROZEN_DELTA",
+          "source_artifact": "outputs/wavelet_frequency_ablation/wavelet_ablation_results.json"
+        },
+        {
+          "ablation": "Wavelet",
+          "metric": "hd95",
+          "candidate_minus_control": "-1.4274259355375065",
+          "better_direction": "lower",
+          "unit": "px",
+          "origin": "COPIED_FROZEN_DELTA",
+          "source_artifact": "outputs/wavelet_frequency_ablation/wavelet_ablation_results.json"
+        },
+        {
+          "ablation": "Landmark",
+          "metric": "wrinkle_dice",
+          "candidate_minus_control": "-0.005507163871118381",
+          "better_direction": "higher",
+          "unit": "unitless",
+          "origin": "COPIED_FROZEN_DELTA",
+          "source_artifact": "outputs/landmark_roi_ablation/landmark_roi_ablation_results.json"
+        },
+        {
+          "ablation": "Landmark",
+          "metric": "boundary_f1_2px",
+          "candidate_minus_control": "-0.0008629484941627963",
+          "better_direction": "higher",
+          "unit": "unitless",
+          "origin": "COPIED_FROZEN_DELTA",
+          "source_artifact": "outputs/landmark_roi_ablation/landmark_roi_ablation_results.json"
+        },
+        {
+          "ablation": "Landmark",
+          "metric": "hd95",
+          "candidate_minus_control": "5.123590699258401",
+          "better_direction": "lower",
+          "unit": "px",
+          "origin": "COPIED_FROZEN_DELTA",
+          "source_artifact": "outputs/landmark_roi_ablation/landmark_roi_ablation_results.json"
+        }
+      ]
+    },
+    "architecture_benchmark.csv": {
+      "source_sha256": "2f6e104ebfb694881ef08ebb741b7733634f899aa6d08330f1b607eebcf66f8c",
+      "rows": [
+        {
+          "model": "unet",
+          "resolution_px": "512",
+          "seed": "42",
+          "stage_A_validation_dice": "0.6256712323734532",
+          "test_dice": "0.6037780946107818",
+          "iou": "0.4324370590951797",
+          "miou": "0.7134880036567114",
+          "precision": "0.6233208045218489",
+          "recall": "0.5854235607342654",
+          "hd95_px": "57.47469380935779",
+          "bf1_2px": "0.7243368604698256",
+          "parameters": "17263042",
+          "pretraining_note": "scratch",
+          "best_epoch": "34",
+          "role": "Primary validation-selected winner",
+          "selection_rule": "Highest StageA global validation Dice,not test ranking"
+        },
+        {
+          "model": "attention_unet",
+          "resolution_px": "512",
+          "seed": "42",
+          "stage_A_validation_dice": "0.600257981296356",
+          "test_dice": "0.5803565383875886",
+          "iou": "0.40880443159187846",
+          "miou": "0.7014343997739882",
+          "precision": "0.5832294654569007",
+          "recall": "0.5775117760555334",
+          "hd95_px": "63.23290995228708",
+          "bf1_2px": "0.6928022002190168",
+          "parameters": "31740402",
+          "pretraining_note": "scratch",
+          "best_epoch": "13",
+          "role": "Retained main semantic comparison",
+          "selection_rule": "Highest StageA global validation Dice,not test ranking"
+        },
+        {
+          "model": "deeplabv3plus",
+          "resolution_px": "512",
+          "seed": "42",
+          "stage_A_validation_dice": "0.599818620991245",
+          "test_dice": "0.588883858700573",
+          "iou": "0.41731778233243016",
+          "miou": "0.7056145337645295",
+          "precision": "0.5662333527354496",
+          "recall": "0.6134220085585246",
+          "hd95_px": "44.83466195261899",
+          "bf1_2px": "0.7279812168120458",
+          "parameters": "26677842",
+          "pretraining_note": "ImageNet-1K encoder; random decoder/head",
+          "best_epoch": "38",
+          "role": "Retained main semantic comparison",
+          "selection_rule": "Highest StageA global validation Dice,not test ranking"
+        },
+        {
+          "model": "segformer_b2",
+          "resolution_px": "512",
+          "seed": "42",
+          "stage_A_validation_dice": "0.6090818570181304",
+          "test_dice": "0.5939058555317355",
+          "iou": "0.42237986543662753",
+          "miou": "0.7080430201313302",
+          "precision": "0.5486876070816676",
+          "recall": "0.6472465049098337",
+          "hd95_px": "40.36490182199678",
+          "bf1_2px": "0.7419208920940225",
+          "parameters": "27348162",
+          "pretraining_note": "ImageNet-1K encoder; random decoder/head",
+          "best_epoch": "32",
+          "role": "Retained main semantic comparison",
+          "selection_rule": "Highest StageA global validation Dice,not test ranking"
+        },
+        {
+          "model": "swin_unet",
+          "resolution_px": "512",
+          "seed": "42",
+          "stage_A_validation_dice": "0.6011726800383153",
+          "test_dice": "0.5988153820457144",
+          "iou": "0.42736365670355303",
+          "miou": "0.7106907237855979",
+          "precision": "0.5722536823028451",
+          "recall": "0.6279628771301995",
+          "hd95_px": "45.27383447675879",
+          "bf1_2px": "0.7427759898012848",
+          "parameters": "27168228",
+          "pretraining_note": "ImageNet-1K Swin-T encoder + shape-compatible mirrored decoder; new head random",
+          "best_epoch": "17",
+          "role": "Retained main semantic comparison",
+          "selection_rule": "Highest StageA global validation Dice,not test ranking"
+        }
+      ]
+    },
+    "baseline_and_loss_results.csv": {
+      "source_sha256": "a71a6731aec4bc9365d860c8ba0110fb459947b529e8ebabb832171eccfb7b7f",
+      "rows": [
+        {
+          "phase": "Phase3",
+          "model": "U-Net",
+          "resolution_px": "1024",
+          "seed": "42",
+          "loss": "CE + Dice",
+          "best_epoch": "20",
+          "validation_dice": "0.6105195796595163",
+          "test_dice": "0.5990985118580896",
+          "test_iou": "0.4276521346641623",
+          "test_precision": "0.5627006032441974",
+          "test_recall": "0.6405308151843093",
+          "checkpoint": "checkpoints/phase03_unet_baseline/best_model.pth",
+          "role": "Historical baseline"
+        },
+        {
+          "phase": "Phase5 selected",
+          "model": "U-Net",
+          "resolution_px": "1024",
+          "seed": "42",
+          "loss": "Weighted CE + Dice",
+          "best_epoch": "16",
+          "validation_dice": "0.6294028957619562",
+          "test_dice": "0.6187390998982",
+          "test_iou": "0.44795237442296265",
+          "test_precision": "0.6046175675258845",
+          "test_recall": "0.6335360565398435",
+          "checkpoint": "checkpoints/phase05_loss_ablation/full/weighted_ce_dice/best_model.pth",
+          "role": "Canonical application reference"
+        }
+      ]
+    },
+    "dataset_summary.csv": {
+      "source_sha256": "497c5d667ffc172bc337fb636781cbb34e8d3e01b5769ed622c709bd64fe00d6",
+      "rows": [
+        {
+          "item": "Supervised images",
+          "value": "1000",
+          "unit": "images",
+          "scope": "Canonical supervised subset"
+        },
+        {
+          "item": "Original RGB width",
+          "value": "1024",
+          "unit": "px",
+          "scope": "1024x1024"
+        },
+        {
+          "item": "Manual wrinkle masks",
+          "value": "1000",
+          "unit": "masks",
+          "scope": "binary1024x1024"
+        },
+        {
+          "item": "Face parsing maps",
+          "value": "1000",
+          "unit": "maps",
+          "scope": "512x512 integer labels"
+        },
+        {
+          "item": "Train",
+          "value": "800",
+          "unit": "images",
+          "scope": "frozen split"
+        },
+        {
+          "item": "Validation",
+          "value": "100",
+          "unit": "images",
+          "scope": "frozen split"
+        },
+        {
+          "item": "Test",
+          "value": "100",
+          "unit": "images",
+          "scope": "fixed reused test"
+        },
+        {
+          "item": "Split seed",
+          "value": "42",
+          "unit": "seed",
+          "scope": "image-level"
+        },
+        {
+          "item": "Subject-disjoint",
+          "value": "UNVERIFIED",
+          "unit": "status",
+          "scope": "No identity grouping or inferred identities"
+        },
+        {
+          "item": "Train foreground fraction",
+          "value": "0.006679521799087524",
+          "unit": "fraction",
+          "scope": "Stored Phase4 train1024 summary"
+        },
+        {
+          "item": "Train foreground percentage",
+          "value": "0.6679521799087524",
+          "unit": "percent",
+          "scope": "DERIVED_FROM_FROZEN_RESULTS D_FG_PERCENT"
+        },
+        {
+          "item": "Background:foreground ratio",
+          "value": "148.71131618083916",
+          "unit": ":1",
+          "scope": "Stored Phase4 train1024 summary"
+        },
+        {
+          "item": "License",
+          "value": "LICENSE_REVIEW_REQUIRED",
+          "unit": "status",
+          "scope": "No blanket image/annotation/redistribution license asserted"
+        }
+      ]
+    },
+    "final_application_models.csv": {
+      "source_sha256": "06b637efcad229eba2e024e59c7fbb516e759995b1eddc4bdea9a458687ba462",
+      "rows": [
+        {
+          "role": "Historical baseline",
+          "model": "Phase3 U-Net",
+          "resolution_px": "1024",
+          "checkpoint": "checkpoints/phase03_unet_baseline/best_model.pth",
+          "test_dice_mean": "0.5990985118580896",
+          "test_dice_sd_ddof1": "",
+          "n_seeds": "1",
+          "purpose": "Baseline"
+        },
+        {
+          "role": "Canonical application",
+          "model": "Phase5 U-Net",
+          "resolution_px": "1024",
+          "checkpoint": "checkpoints/phase05_loss_ablation/full/weighted_ce_dice/best_model.pth",
+          "test_dice_mean": "0.6187390998982",
+          "test_dice_sd_ddof1": "",
+          "n_seeds": "1",
+          "purpose": "GUI/inference;seed42 epoch16"
+        },
+        {
+          "role": "Research benchmark winner",
+          "model": "Benchmark U-Net",
+          "resolution_px": "512",
+          "checkpoint": "Frozen research bests for seeds42/7/21",
+          "test_dice_mean": "0.6067291333498366",
+          "test_dice_sd_ddof1": "0.002600256442739703",
+          "n_seeds": "3",
+          "purpose": "Architecture comparison;no implicit GUI replacement"
+        }
+      ]
+    },
+    "landmark_paired_dice.csv": {
+      "source_sha256": "61d053a3a1446f62dd1e7264ba883ebb92a64332ba8b07fc1803f6f86fd234db",
+      "rows": [
+        {
+          "seed": "42",
+          "manual_dice": "0.6119234991192791",
+          "landmark_dice": "0.6046604242986933",
+          "delta_dice": "-0.0072630748205858575",
+          "origin": "COPIED_FROZEN_DELTA"
+        },
+        {
+          "seed": "7",
+          "manual_dice": "0.601638180921567",
+          "landmark_dice": "0.5988139172307632",
+          "delta_dice": "-0.0028242636908037966",
+          "origin": "COPIED_FROZEN_DELTA"
+        },
+        {
+          "seed": "21",
+          "manual_dice": "0.6055987222135488",
+          "landmark_dice": "0.5991645691115834",
+          "delta_dice": "-0.006434153101965379",
+          "origin": "COPIED_FROZEN_DELTA"
+        }
+      ]
+    },
+    "lecturer_ablations.csv": {
+      "source_sha256": "bb0f59881ec14d6901edd65ef93fdbc0d28d6f3ab280ad0dbc78d37cc2790e7d",
+      "rows": [
+        {
+          "ablation": "Boundary",
+          "control": "control",
+          "candidate": "boundary",
+          "seeds": "42;7;21",
+          "primary_result": "Dice/BF1@2/HD95; see numerical columns and separate metric panels",
+          "control_dice_mean": "0.6067291333498366",
+          "candidate_dice_mean": "0.6078960457246995",
+          "secondary_result": "P/R,IoU and empty-mask sensitivity retained",
+          "integrity_status": "PARTIAL_BOUNDARY_LOSS_ABLATION",
+          "scientific_conclusion": "MIXED_RESULT",
+          "promoted": "false",
+          "limitation": "Pre-freeze byte-open audit deviation; HD95 empty-mask-sensitive"
+        },
+        {
+          "ablation": "Wavelet",
+          "control": "RGB-only",
+          "candidate": "RGB + Wavelet",
+          "seeds": "42;7;21",
+          "primary_result": "Dice/BF1@2/HD95; see numerical columns and separate metric panels",
+          "control_dice_mean": "0.6067291333498366",
+          "candidate_dice_mean": "0.5867152584787115",
+          "secondary_result": "P/R,IoU and empty-mask sensitivity retained",
+          "integrity_status": "PASS_WAVELET_FREQUENCY_ABLATION",
+          "scientific_conclusion": "MIXED_RESULT",
+          "promoted": "false",
+          "limitation": "Only Haar level1 signed early fusion; HD95 improvement empty-case-sensitive"
+        },
+        {
+          "ablation": "Landmark",
+          "control": "manual",
+          "candidate": "landmark",
+          "seeds": "42;7;21",
+          "primary_result": "Dice/BF1@2/HD95; see numerical columns and separate metric panels",
+          "control_dice_mean": "0.606386800751465",
+          "candidate_dice_mean": "0.6008796368803466",
+          "secondary_result": "P/R,IoU and empty-mask sensitivity retained",
+          "integrity_status": "PASS_LANDMARK_NORMALIZED_ROI_ABLATION",
+          "scientific_conclusion": "NO_IMPROVEMENT",
+          "promoted": "false",
+          "limitation": "Condition-specific512 grids; six fresh runs; geometry success is not efficacy"
+        }
+      ]
+    },
+    "lecturer_requirements.csv": {
+      "source_sha256": "4a18f686232f6c97e9276532fc7fc13e00e20f2eaf689cd00daa1cb673a8a311",
+      "rows": [
+        {
+          "requirement": "unet",
+          "status": "COMPLETED_RECORDED",
+          "evidence": "reports/master_architecture_benchmark.md",
+          "canonical_artifact": "outputs/architecture_benchmark/summaries/master_results.json",
+          "result": "Validation-selected winner U-Net; all models retained",
+          "limitation": "Practical benchmark; differing pretraining; one reused image-level split; n3 only top2",
+          "report_section_recommendation": "Architecture benchmark/results"
+        },
+        {
+          "requirement": "attention_unet",
+          "status": "COMPLETED_RECORDED",
+          "evidence": "reports/master_architecture_benchmark.md",
+          "canonical_artifact": "outputs/architecture_benchmark/summaries/master_results.json",
+          "result": "Validation-selected winner U-Net; all models retained",
+          "limitation": "Practical benchmark; differing pretraining; one reused image-level split; n3 only top2",
+          "report_section_recommendation": "Architecture benchmark/results"
+        },
+        {
+          "requirement": "deeplabv3plus",
+          "status": "COMPLETED_RECORDED",
+          "evidence": "reports/master_architecture_benchmark.md",
+          "canonical_artifact": "outputs/architecture_benchmark/summaries/master_results.json",
+          "result": "Validation-selected winner U-Net; all models retained",
+          "limitation": "Practical benchmark; differing pretraining; one reused image-level split; n3 only top2",
+          "report_section_recommendation": "Architecture benchmark/results"
+        },
+        {
+          "requirement": "segformer_b2",
+          "status": "COMPLETED_RECORDED",
+          "evidence": "reports/master_architecture_benchmark.md",
+          "canonical_artifact": "outputs/architecture_benchmark/summaries/master_results.json",
+          "result": "Validation-selected winner U-Net; all models retained",
+          "limitation": "Practical benchmark; differing pretraining; one reused image-level split; n3 only top2",
+          "report_section_recommendation": "Architecture benchmark/results"
+        },
+        {
+          "requirement": "swin_unet",
+          "status": "COMPLETED_RECORDED",
+          "evidence": "reports/master_architecture_benchmark.md",
+          "canonical_artifact": "outputs/architecture_benchmark/summaries/master_results.json",
+          "result": "Validation-selected winner U-Net; all models retained",
+          "limitation": "Practical benchmark; differing pretraining; one reused image-level split; n3 only top2",
+          "report_section_recommendation": "Architecture benchmark/results"
+        },
+        {
+          "requirement": "YOLOv8x-Seg",
+          "status": "PARTIAL_PREFLIGHT_BLOCKED",
+          "evidence": "reports/yolov8x_seg_implementation_and_preflight.md",
+          "canonical_artifact": "outputs/yolov8x_seg_preflight/completion.json",
+          "result": "PSEUDO_INSTANCE_ENCODING_NOT_READY",
+          "limitation": "900/900 accepted; fidelity failed; no full training/accuracy/hardware conclusion; secondary candidate only",
+          "report_section_recommendation": "Secondary model feasibility/limitations"
+        },
+        {
+          "requirement": "mIoU",
+          "status": "RECORDED",
+          "evidence": "reports/master_architecture_benchmark.md",
+          "canonical_artifact": "src/evaluation/benchmark_metrics.py",
+          "result": "Existing frozen metric tables copied by group",
+          "limitation": "Overlap global, surface macro; pixel grid/empty policy matters; no new evaluation",
+          "report_section_recommendation": "Metrics/results"
+        },
+        {
+          "requirement": "Dice",
+          "status": "RECORDED",
+          "evidence": "reports/master_architecture_benchmark.md",
+          "canonical_artifact": "src/evaluation/benchmark_metrics.py",
+          "result": "Existing frozen metric tables copied by group",
+          "limitation": "Overlap global, surface macro; pixel grid/empty policy matters; no new evaluation",
+          "report_section_recommendation": "Metrics/results"
+        },
+        {
+          "requirement": "HD95",
+          "status": "RECORDED",
+          "evidence": "reports/master_architecture_benchmark.md",
+          "canonical_artifact": "src/evaluation/benchmark_metrics.py",
+          "result": "Existing frozen metric tables copied by group",
+          "limitation": "Overlap global, surface macro; pixel grid/empty policy matters; no new evaluation",
+          "report_section_recommendation": "Metrics/results"
+        },
+        {
+          "requirement": "F1-Boundary / BF1@2",
+          "status": "RECORDED",
+          "evidence": "reports/master_architecture_benchmark.md",
+          "canonical_artifact": "src/evaluation/benchmark_metrics.py",
+          "result": "Existing frozen metric tables copied by group",
+          "limitation": "Overlap global, surface macro; pixel grid/empty policy matters; no new evaluation",
+          "report_section_recommendation": "Metrics/results"
+        },
+        {
+          "requirement": "Boundary Loss",
+          "status": "COMPLETED_WITH_RECORDED_LIMITATIONS",
+          "evidence": "reports/boundary_loss_ablation.md",
+          "canonical_artifact": "outputs/boundary_loss_ablation/completion.json",
+          "result": "MIXED_RESULT; integrity PARTIAL",
+          "limitation": "No promotion; scope and audit/empty-mask caveats retained",
+          "report_section_recommendation": "Lecturer-required ablations"
+        },
+        {
+          "requirement": "Wavelet/Frequency",
+          "status": "COMPLETED_WITH_RECORDED_LIMITATIONS",
+          "evidence": "reports/wavelet_frequency_ablation.md",
+          "canonical_artifact": "outputs/wavelet_frequency_ablation/completion.json",
+          "result": "MIXED_RESULT; DO_NOT_PROMOTE_WAVELET",
+          "limitation": "No promotion; scope and audit/empty-mask caveats retained",
+          "report_section_recommendation": "Lecturer-required ablations"
+        },
+        {
+          "requirement": "Landmark ROI vs manual crop",
+          "status": "COMPLETED_WITH_RECORDED_LIMITATIONS",
+          "evidence": "reports/landmark_normalized_roi_ablation.md",
+          "canonical_artifact": "outputs/landmark_roi_ablation/completion.json",
+          "result": "NO_IMPROVEMENT; integrity PASS",
+          "limitation": "No promotion; scope and audit/empty-mask caveats retained",
+          "report_section_recommendation": "Lecturer-required ablations"
+        },
+        {
+          "requirement": "Clinical MAE",
+          "status": "NOT_AVAILABLE",
+          "evidence": "reports/phase_11_aging_target_feasibility.md",
+          "canonical_artifact": "outputs/phase18_annotation_strategy/summary.json",
+          "result": "No clinical severity/age target evaluation",
+          "limitation": "Morphometric MAE exists but is not clinical prediction error",
+          "report_section_recommendation": "Clinical boundary/quantification"
+        },
+        {
+          "requirement": "Cohen Quadratic Weighted Kappa",
+          "status": "NOT_AVAILABLE",
+          "evidence": "reports/phase_18_annotation_strategy.md",
+          "canonical_artifact": "outputs/phase18_annotation_strategy/summary.json",
+          "result": "No expert clinical grading labels",
+          "limitation": "Do not invent a QWK result or map WBAL to clinical scales",
+          "report_section_recommendation": "Limitations/future work"
+        },
+        {
+          "requirement": "Clinical grading availability",
+          "status": "DATA_FEASIBILITY_BLOCKED",
+          "evidence": "reports/phase_11_aging_target_feasibility.md",
+          "canonical_artifact": "outputs/phase18_annotation_strategy/summary.json",
+          "result": "CLINICAL_SCORING_DATA_READY=NO",
+          "limitation": "WBAL is relative/project-specific; annotation preparation is not completed clinical truth",
+          "report_section_recommendation": "Scientific boundary"
+        }
+      ]
+    },
+    "morphometry_results.csv": {
+      "source_sha256": "1d301713ba741b1b7d916f9316f9bfcab0018773b07be18aba58527355721377",
+      "rows": [
+        {
+          "feature": "area",
+          "feature_type": "count",
+          "mae": "2118.7",
+          "median_absolute_error": "1770.5",
+          "mean_signed_error_bias": "355.16",
+          "normalized_mae_by_mean_abs_gt": "0.28532528186426337",
+          "spearman": "0.8697869786978697",
+          "pearson": "0.9083360723410014",
+          "gt_mean_abs_scale": "7425.56",
+          "unit": "px",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        },
+        {
+          "feature": "density",
+          "feature_type": "continuous",
+          "mae": "0.0067330271032887655",
+          "median_absolute_error": "0.005874184668611917",
+          "mean_signed_error_bias": "0.001397580915814314",
+          "normalized_mae_by_mean_abs_gt": "0.2869905910200624",
+          "spearman": "0.836027602760276",
+          "pearson": "0.8983228246788534",
+          "gt_mean_abs_scale": "0.02346079388650789",
+          "unit": "fraction",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        },
+        {
+          "feature": "component_count",
+          "feature_type": "count",
+          "mae": "4.79",
+          "median_absolute_error": "4",
+          "mean_signed_error_bias": "0.51",
+          "normalized_mae_by_mean_abs_gt": "0.33217753120665744",
+          "spearman": "0.7238772755010578",
+          "pearson": "0.8073057837222044",
+          "gt_mean_abs_scale": "14.42",
+          "unit": "count/proxy",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        },
+        {
+          "feature": "skeleton_length",
+          "feature_type": "continuous",
+          "mae": "708.0058343311805",
+          "median_absolute_error": "377.3218971944476",
+          "mean_signed_error_bias": "-228.55428350235468",
+          "normalized_mae_by_mean_abs_gt": "0.2794999383407861",
+          "spearman": "0.8630543054305428",
+          "pearson": "0.8791683844761986",
+          "gt_mean_abs_scale": "2533.1162451561245",
+          "unit": "px",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        },
+        {
+          "feature": "endpoint_count",
+          "feature_type": "count",
+          "mae": "33.87",
+          "median_absolute_error": "26",
+          "mean_signed_error_bias": "-22.79",
+          "normalized_mae_by_mean_abs_gt": "0.3285797438882421",
+          "spearman": "0.8171707744560832",
+          "pearson": "0.87535375316565",
+          "gt_mean_abs_scale": "103.08",
+          "unit": "count/proxy",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        },
+        {
+          "feature": "branch_count",
+          "feature_type": "count",
+          "mae": "27.23",
+          "median_absolute_error": "15.5",
+          "mean_signed_error_bias": "-13.15",
+          "normalized_mae_by_mean_abs_gt": "0.2954003037535257",
+          "spearman": "0.8394625644339173",
+          "pearson": "0.873881613054084",
+          "gt_mean_abs_scale": "92.18",
+          "unit": "count/proxy",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        },
+        {
+          "feature": "mean_thickness",
+          "feature_type": "continuous",
+          "mae": "1.461984877952634",
+          "median_absolute_error": "1.422400500155288",
+          "mean_signed_error_bias": "1.2565873954732896",
+          "normalized_mae_by_mean_abs_gt": "0.2511299965927442",
+          "spearman": "0.17068106810681066",
+          "pearson": "0.1883366080827916",
+          "gt_mean_abs_scale": "5.821625842346205",
+          "unit": "px",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        },
+        {
+          "feature": "median_thickness",
+          "feature_type": "continuous",
+          "mae": "1.4958064283753996",
+          "median_absolute_error": "1.5542483014355977",
+          "mean_signed_error_bias": "1.3087886411888703",
+          "normalized_mae_by_mean_abs_gt": "0.24569019935272746",
+          "spearman": "0.18115272789905518",
+          "pearson": "0.17184428630865878",
+          "gt_mean_abs_scale": "6.088181100899067",
+          "unit": "px",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        },
+        {
+          "feature": "largest_component_ratio",
+          "feature_type": "continuous",
+          "mae": "0.08606374082886087",
+          "median_absolute_error": "0.05046071405643408",
+          "mean_signed_error_bias": "0.021849474650689364",
+          "normalized_mae_by_mean_abs_gt": "0.31594550416397466",
+          "spearman": "0.6545094509450943",
+          "pearson": "0.6212864613764536",
+          "gt_mean_abs_scale": "0.27240058710945947",
+          "unit": "count/proxy",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        },
+        {
+          "feature": "tiny_fragment_count",
+          "feature_type": "count",
+          "mae": "2.29",
+          "median_absolute_error": "2",
+          "mean_signed_error_bias": "0.17",
+          "normalized_mae_by_mean_abs_gt": "1.3963414634146343",
+          "spearman": "-0.1456288810578207",
+          "pearson": "-0.020744190334825257",
+          "gt_mean_abs_scale": "1.64",
+          "unit": "count/proxy",
+          "interpretation_scope": "Exploratory pixel morphometry;not clinical"
+        }
+      ]
+    },
+    "multiseed_loss_confirmation.csv": {
+      "source_sha256": "cc0fd2217214bca0f3886923e9dd71296e322052d8480092cf78967dbc1cac73",
+      "rows": [
+        {
+          "condition": "baseline",
+          "test_dice_mean": "0.6036426350523156",
+          "test_dice_sd_ddof1": "0.007641858685148788",
+          "test_iou_mean": "0.4323267893209158",
+          "test_iou_sd_ddof1": "0.007863521622332057",
+          "seeds": "42;7;21",
+          "n": "3",
+          "paired_dice_wins": "0",
+          "scope": "1024 paired loss comparison; seed42 reused historically"
+        },
+        {
+          "condition": "weighted_ce_dice",
+          "test_dice_mean": "0.6172933591695072",
+          "test_dice_sd_ddof1": "0.001474402350517498",
+          "test_iou_mean": "0.4464395099375164",
+          "test_iou_sd_ddof1": "0.001542269474340531",
+          "seeds": "42;7;21",
+          "n": "3",
+          "paired_dice_wins": "3",
+          "scope": "1024 paired loss comparison; seed42 reused historically"
+        }
+      ]
+    },
+    "preprocessing_summary.csv": {
+      "source_sha256": "4594bd5939cf834d9eb5337c35aa12df66c7cfba9ac6c948823383e0d6d5124d",
+      "rows": [
+        {
+          "context": "Dataset/application1024 lineage",
+          "stage": "Original RGB",
+          "geometry": "1024x1024 RGB",
+          "operation": "Read unchanged FFHQ source",
+          "labels": "N/A"
+        },
+        {
+          "context": "Dataset deterministic masking",
+          "stage": "Parsing labels",
+          "geometry": "512x512 integer ->1024 nearest only",
+          "operation": "In-memory integer cast; retain skin1 or nose10",
+          "labels": "1|10"
+        },
+        {
+          "context": "Dataset deterministic masking",
+          "stage": "Masked RGB",
+          "geometry": "1024x1024",
+          "operation": "Preserve RGB inside support; zero outside",
+          "labels": "No GT alteration"
+        },
+        {
+          "context": "Canonical external application",
+          "stage": "P2 support",
+          "geometry": "Aspect-preserving bilinear RGB resize,centered black pad1024; nearest support",
+          "operation": "Pinned parser on external face input; labels1|10 support",
+          "labels": "No landmark alignment"
+        },
+        {
+          "context": "Canonical application",
+          "stage": "Tensor",
+          "geometry": "[1,3,1024,1024]",
+          "operation": "RGB float/255 in[0,1]",
+          "labels": "No augmentation or enhancement"
+        },
+        {
+          "context": "Main architecture research",
+          "stage": "Common research geometry",
+          "geometry": "RGB512 BILINEAR;GT512 NEAREST",
+          "operation": "Model-specific zero_one/ImageNet numerical normalization",
+          "labels": "Same binary semantic GT content"
+        },
+        {
+          "context": "Research-only Wavelet",
+          "stage": "Frequency channels",
+          "geometry": "Tested Haar level1 signed high-frequency channels,512 early fusion",
+          "operation": "Not promoted",
+          "labels": "Not in application"
+        },
+        {
+          "context": "Research-only Landmark",
+          "stage": "Similarity normalization",
+          "geometry": "Orientation/global dense scale/position; common512 crop",
+          "operation": "NO_IMPROVEMENT;not promoted",
+          "labels": "Not in application"
+        }
+      ]
+    },
+    "top2_multiseed_results.csv": {
+      "source_sha256": "4530bb88dfc1004eaca6da6cea7bfb2751bf2997612d1db245c7e082de82056c",
+      "rows": [
+        {
+          "model": "unet",
+          "seeds": "42;7;21",
+          "n": "3",
+          "resolution_px": "512",
+          "wrinkle_dice_mean": "0.6067291333498366",
+          "wrinkle_dice_sd_ddof1": "0.002600256442739703",
+          "wrinkle_iou_mean": "0.4354743845742478",
+          "wrinkle_iou_sd_ddof1": "0.0026765729035830863",
+          "hd95_mean": "54.68146948509851",
+          "hd95_sd_ddof1": "2.419207160008108",
+          "boundary_f1_2px_mean": "0.7240051845685546",
+          "boundary_f1_2px_sd_ddof1": "0.0013872633719376828",
+          "precision_mean": "0.6088116814360152",
+          "precision_sd_ddof1": "0.016925252311748597",
+          "recall_mean": "0.6054186023950934",
+          "recall_sd_ddof1": "0.020454178672862484"
+        },
+        {
+          "model": "segformer_b2",
+          "seeds": "42;7;21",
+          "n": "3",
+          "resolution_px": "512",
+          "wrinkle_dice_mean": "0.5970417135520373",
+          "wrinkle_dice_sd_ddof1": "0.0038503160781122757",
+          "wrinkle_iou_mean": "0.42556630032031484",
+          "wrinkle_iou_sd_ddof1": "0.003916790731427834",
+          "hd95_mean": "39.77531901666266",
+          "hd95_sd_ddof1": "2.715444516982953",
+          "boundary_f1_2px_mean": "0.7443227455407965",
+          "boundary_f1_2px_sd_ddof1": "0.0040494915232702905",
+          "precision_mean": "0.5456727057347273",
+          "precision_sd_ddof1": "0.008977811183037416",
+          "recall_mean": "0.6593405408901297",
+          "recall_sd_ddof1": "0.012121073340387605"
+        }
+      ]
+    },
+    "wbal_definition.csv": {
+      "source_sha256": "a6a75897f31eea4ecf21fd221e63faabd228e4c8b5181e169a42d98a495b9a11",
+      "rows": [
+        {
+          "component": "Name",
+          "definition": "Relative Wrinkle-Based Aging Level"
+        },
+        {
+          "component": "Reference",
+          "definition": "100 frozen Phase9 FFHQ model predictions"
+        },
+        {
+          "component": "Density percentile",
+          "definition": "Empirical midrank of predicted whole-face density"
+        },
+        {
+          "component": "Skeleton percentile",
+          "definition": "Empirical midrank of predicted skeleton length"
+        },
+        {
+          "component": "Percentile formula",
+          "definition": "100*(count(reference<value)+0.5*count(reference==value))/n"
+        },
+        {
+          "component": "Combination",
+          "definition": "Unweighted mean of the two percentiles"
+        },
+        {
+          "component": "Grades",
+          "definition": "0:[0,25);1:[25,50);2:[50,75);3:[75,100]"
+        },
+        {
+          "component": "Area",
+          "definition": "Reported only;excluded from grade"
+        },
+        {
+          "component": "ROI",
+          "definition": "Interpretation only;excluded from grade"
+        },
+        {
+          "component": "Scientific boundary",
+          "definition": "Not chronological/biological age,clinical severity,diagnosis,Glogau,Lemperle or WSRS"
+        }
+      ]
+    },
+    "yolo_preflight_summary.csv": {
+      "source_sha256": "9fab0a8eb1710c34b9566f04063f320c87abe2634d49c9d0429acec3ae84e81a",
+      "rows": [
+        {
+          "item": "Role",
+          "value": "SECONDARY_INSTANCE_SEGMENTATION_CANDIDATE",
+          "requirement_or_scope": "Not in main semantic ranking"
+        },
+        {
+          "item": "Original GT",
+          "value": "BINARY_SEMANTIC",
+          "requirement_or_scope": "Not true instance annotations"
+        },
+        {
+          "item": "Derived GT",
+          "value": "PSEUDO_INSTANCES_FROM8_CONNECTED_COMPONENTS",
+          "requirement_or_scope": "No GT morphology/repair"
+        },
+        {
+          "item": "Loader decoded",
+          "value": "900",
+          "requirement_or_scope": "900/900 PASS"
+        },
+        {
+          "item": "Mean retention",
+          "value": "0.9399321237593943",
+          "requirement_or_scope": ">=0.98 required"
+        },
+        {
+          "item": "Median retention",
+          "value": "0.9424068222057869",
+          "requirement_or_scope": ">=0.99 required"
+        },
+        {
+          "item": "Mean round-trip Dice",
+          "value": "0.9422512833297494",
+          "requirement_or_scope": ">=0.98 required"
+        },
+        {
+          "item": "Images losing all positive GT",
+          "value": "0",
+          "requirement_or_scope": "0 required"
+        },
+        {
+          "item": "Encoding",
+          "value": "FAIL",
+          "requirement_or_scope": "PSEUDO_INSTANCE_ENCODING_NOT_READY"
+        },
+        {
+          "item": "Full training",
+          "value": "NO",
+          "requirement_or_scope": "Not performed"
+        },
+        {
+          "item": "Model accuracy conclusion",
+          "value": "NONE",
+          "requirement_or_scope": "Not assessed"
+        },
+        {
+          "item": "Hardware conclusion",
+          "value": "NONE",
+          "requirement_or_scope": "Feasibility not assessed"
+        }
+      ]
+    }
+  }
+}

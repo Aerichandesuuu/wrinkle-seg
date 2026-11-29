@@ -1,0 +1,126 @@
+{
+  "scope": "Historical identities only. Public adapters have separate source hashes. Full private evidence is not bundled.",
+  "protocols": [
+    {
+      "name": "architecture_parent",
+      "hash": "2c60feb71e3643d887e7fe747cf641cf929c19b69fead0883482122e1d9f35be",
+      "hash_kind": "scientific_canonical_JSON_hash",
+      "status": "CANONICAL_FINAL",
+      "scope": "Five semantic architectures;512 common evaluator",
+      "artifact_byte_sha256": "5c10319e32f6d0790444592954fa6c39e2efb1314e46254cc3110e38a1b388f4",
+      "archive_artifact_path": "outputs/benchmark_preflight/protocol_final.json",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "boundary",
+      "hash": "6640936402560b43903eae290c45a5f21c9130889301a3bccfe849dbabff9659",
+      "hash_kind": "scientific_canonical_JSON_hash",
+      "status": "CANONICAL_PARTIAL",
+      "scope": "Frozen boundary loss; PARTIAL integrity; MIXED_RESULT",
+      "artifact_byte_sha256": "7843e16551401c9e8cb03d93ad071265cb343f9f286528b9be50e884fa85b87a",
+      "archive_artifact_path": "outputs/boundary_loss_ablation/protocol/boundary_ablation_protocol.json",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "wavelet_frequency",
+      "hash": "dd5d1079a4e3d8d487e22bdb37c50facc58942e20bd46e648c0cdf440665d02f",
+      "hash_kind": "scientific_canonical_JSON_hash",
+      "status": "CANONICAL_NEGATIVE_RESULT",
+      "scope": "Haar level1 signed high-frequency early fusion only; MIXED_RESULT; do not promote",
+      "artifact_byte_sha256": "c4c876b6e8840fdd18ea7ba87a7ecd9197ee2ebeaa703e5b0b2d484378b0f6ec",
+      "archive_artifact_path": "outputs/frequency_stream_preflight/protocol_final.json",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "landmark_final_geometry",
+      "hash": "7dd13a1fe044dd404d937a6ac88cb4e7f9a88c92aebf007a5094d70a32c8a75b",
+      "hash_kind": "scientific_canonical_JSON_hash",
+      "status": "CANONICAL_NEGATIVE_RESULT",
+      "scope": "Orientation/global dense scale/position; six-run ablation NO_IMPROVEMENT",
+      "artifact_byte_sha256": "f29f31d5d3d45e221aacf97fc422fd1f43fefcc246d480ad72b861aca8019e5c",
+      "archive_artifact_path": "outputs/landmark_roi_final_protocol/landmark_roi_final_protocol.json",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "yolo_pseudo_instance_evidence",
+      "hash": "3dfa829ade25fafd2302b8dc95926a1c9cb8e450d26021cabc6c219aab654b76",
+      "hash_kind": "scientific_canonical_JSON_hash",
+      "status": "CANONICAL_PARTIAL",
+      "scope": "Encoding evidence FAIL; not authorization for full training",
+      "artifact_byte_sha256": "a0e8a14fe04dd17cba1379150c121c5676fd42f50ee4e30d23861163427f0e65",
+      "archive_artifact_path": "outputs/yolov8x_seg_preflight/pseudo_instance_protocol.json",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "architecture_run_freeze",
+      "hash": "b12cca1502ccca2e23b1d9e7521f55222d0184f1f2af1fc10009e5294530307f",
+      "hash_kind": "artifact_byte_SHA256",
+      "status": "CANONICAL_FINAL",
+      "scope": "Completed-run checkpoint selection freeze, not an efficacy claim",
+      "archive_artifact_path": "outputs/architecture_benchmark/benchmark_freeze.json",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "wavelet_ablation_freeze",
+      "hash": "56b4ddc32d36bc654914a3d266235390e8e65d6af1fe587bbc877eb33f85aa25",
+      "hash_kind": "artifact_byte_SHA256",
+      "status": "CANONICAL_FINAL",
+      "scope": "Completed-run checkpoint selection freeze, not an efficacy claim",
+      "archive_artifact_path": "outputs/wavelet_frequency_ablation/wavelet_ablation_freeze.json",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "landmark_ablation_freeze",
+      "hash": "51ea0b7ad0f0a8db7ad528a6e15befb9ebf288c634e2e0affe91fe263acc1127",
+      "hash_kind": "artifact_byte_SHA256",
+      "status": "CANONICAL_FINAL",
+      "scope": "Completed-run checkpoint selection freeze, not an efficacy claim",
+      "archive_artifact_path": "outputs/landmark_roi_ablation/landmark_roi_ablation_freeze.json",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "boundary_ablation_freeze",
+      "hash": "6a4b636a73d3a80e1950e380026d54a477bd7e1e06fa7476d3110d1b47d9a2f3",
+      "hash_kind": "artifact_byte_SHA256",
+      "status": "CANONICAL_PARTIAL",
+      "scope": "Immutable historical freeze; strict byte-open ordering deviation preserved",
+      "archive_artifact_path": "outputs/boundary_loss_ablation/boundary_ablation_freeze.json",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "WBAL_implementation_reference_identity",
+      "hash": "4496ad022bb5ac4b8d27774aab4fb8cc8e65347bc168b97ca9a2ec547c60e433",
+      "hash_kind": "freeze_composite_identity_NOT_retrospective_experimental_protocol",
+      "status": "CANONICAL_FINAL",
+      "scope": "Existing algorithm/reference preserved, not recalibrated",
+      "archive_artifact_path": "src/aging/wbal.py",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "canonical_application_identity",
+      "hash": "ecef72371c4dc5aa13150660e1ff26d5f34ba0ce7f2646312e42d5438e216ffa",
+      "hash_kind": "freeze_composite_identity_NOT_new_training_protocol",
+      "status": "CANONICAL_FINAL",
+      "scope": "Existing Phase5 U-Net1024 application path; no behavior changes",
+      "archive_artifact_path": "src/config/paths.py",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "canonical_preprocessing_implementation_identity",
+      "hash": "11d62828bade7f50bc2b8901d80c798fb0567558d0a920b2234ae9e1b0e32309",
+      "hash_kind": "freeze_composite_source_identity",
+      "status": "CANONICAL_FINAL",
+      "scope": "Dataset skin/nose masking and application P2 implementation, distinct contexts",
+      "archive_artifact_path": "src/preprocessing/create_masked_faces.py",
+      "archive_artifact_bundled": false
+    },
+    {
+      "name": "yolo_secondary_full_protocol",
+      "hash": null,
+      "status": "FUTURE_WORK",
+      "scope": "NOT_FROZEN; encoding gate failed",
+      "archive_artifact_path": "outputs/yolov8x_seg_preflight/secondary_protocol.json",
+      "archive_artifact_bundled": false
+    }
+  ]
+}

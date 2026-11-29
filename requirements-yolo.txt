@@ -1,0 +1,7 @@
+# Optional historical secondary preflight profile only; AGPL/license review required.
+# No full YOLO training was performed and no runnable YOLO CLI is staged.
+-r requirements.txt
+# Optional secondary instance-segmentation runtime, checked against core constraints.
+ultralytics==8.3.40
+ultralytics-thop==2.2.5
+py-cpuinfo==9.0.0

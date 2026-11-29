@@ -1,0 +1,16 @@
+{
+  "id_pattern": "^[0-9]{5}$",
+  "expected": {
+    "ffhq_images": {"extension": ".png", "size": [1024, 1024], "mode": "RGB"},
+    "manual_wrinkle_masks": {"extension": ".png", "size": [1024, 1024], "mode": "L"},
+    "weak_wrinkle_masks": {"extension": ".png", "size": [1024, 1024], "mode": "L"},
+    "face_parsed_labels": {"extension": ".npy", "shape": [512, 512]}
+  },
+  "official_counts": {
+    "ffhq_images_for_weak_stage": 50000,
+    "manual_wrinkle_masks": 1000,
+    "weak_wrinkle_masks": 50000,
+    "face_parsed_labels": 1000
+  }
+}
+
