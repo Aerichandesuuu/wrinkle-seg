@@ -1,4 +1,4 @@
-# Phân đoạn nếp nhăn khuôn mặt bằng học sâu
+# Nhận diện nếp nhăn khuôn mặt bằng học sâu
 
 > **Đề tài thực tập tốt nghiệp — Khoa học dữ liệu**  
 > Xây dựng mô hình học sâu nhận diện vùng nếp nhăn trên ảnh khuôn mặt, phân tích một số đặc trưng hình thái và minh họa kết quả qua giao diện tiếng Việt.
@@ -9,9 +9,9 @@
 
 ## 1. Đề tài này làm gì?
 
-Mục tiêu chính là **phân đoạn ngữ nghĩa nếp nhăn** (*semantic segmentation*): với mỗi điểm ảnh trên khuôn mặt, mô hình xác định điểm đó thuộc **vùng nếp nhăn** hay **vùng nền**. Kết quả là một *mặt nạ nhị phân* (ảnh chỉ thể hiện hai lớp) cho biết vị trí và phạm vi vùng nếp nhăn được dự đoán.
+Mục tiêu chính là **phân đoạn ngữ nghĩa nếp nhăn** (*semantic segmentation*): với mỗi điểm ảnh trên khuôn mặt, mô hình xác định điểm đó thuộc **vùng nếp nhăn** hay **vùng nền**. Kết quả là một *mask nhị phân* (ảnh chỉ thể hiện hai lớp) cho biết vị trí và phạm vi vùng nếp nhăn được dự đoán.
 
-Từ mặt nạ này, ứng dụng tiếp tục:
+Từ mask này, ứng dụng tiếp tục:
 
 - Hiển thị vùng nếp nhăn và ảnh chồng lớp (*overlay*) để dễ quan sát.
 - Tính các đặc trưng hình thái như **diện tích**, **mật độ nếp nhăn** và **chiều dài khung xương** (*skeleton*: biểu diễn đường trung tâm của các vùng nếp nhăn).
@@ -169,7 +169,7 @@ Các lệnh trên dành cho cấu hình Windows/CUDA được ghi nhận; **chư
 | Mã nguồn và checkpoint bộ phân vùng khuôn mặt | Xác định vùng hỗ trợ khi phân tích ảnh bên ngoài | `WRINKLE_PARSER_SOURCE`, `WRINKLE_PARSER_CHECKPOINT` |
 | Tập tham chiếu WBAL gồm đúng 100 hàng | Tính mức WBAL tương đối | `WRINKLE_WBAL_REFERENCE` |
 
-Chỉ sử dụng tệp nhận được từ **nguồn có quyền cung cấp** và phù hợp phiên bản yêu cầu. Đọc [hướng dẫn tài sản](docs/assets.md) để biết định dạng và mã kiểm tra.
+Chỉ sử dụng tệp nhận được từ **nguồn có quyền cung cấp** và phù hợp phiên bản yêu cầu. Đọc [hướng dẫn tài nguyên](docs/assets.md) để biết định dạng và mã kiểm tra.
 
 Ví dụ cấu hình trong PowerShell — **phải thay các đường dẫn minh họa bằng đường dẫn thật trên máy**:
 
@@ -183,7 +183,7 @@ $env:WRINKLE_RUNTIME_ROOT = 'D:\wrinkle-local-results'
 python scripts/check_assets.py --input-mode external
 ```
 
-Các đường dẫn trên **chỉ là ví dụ, không trỏ đến tệp có sẵn**. Không sao chép nguyên rồi mong ứng dụng hoạt động. `.env.example` không tự động được nạp; phải thiết lập biến môi trường trước khi chạy Python. Có thể dùng `WRINKLE_ASSET_ROOT` cho một số đường dẫn mặc định theo [tài liệu tài sản](docs/assets.md).
+Các đường dẫn trên **chỉ là ví dụ, không trỏ đến tệp có sẵn**. Không sao chép nguyên rồi mong ứng dụng hoạt động. `.env.example` không tự động được nạp; phải thiết lập biến môi trường trước khi chạy Python. Có thể dùng `WRINKLE_ASSET_ROOT` cho một số đường dẫn mặc định theo [tài liệu](docs/assets.md).
 
 Checkpoint ứng dụng đúng phiên bản có SHA256:
 
@@ -219,7 +219,7 @@ Thay đường dẫn ảnh và thư mục đầu ra bằng đường dẫn thậ
 |---|---|
 | Hiểu toàn bộ luồng xử lý | [docs/CORE_PIPELINE.md](docs/CORE_PIPELINE.md) |
 | Sử dụng giao diện | [docs/GUI_V1.md](docs/GUI_V1.md) và [RC3](docs/RC3_GUI_PRESENTATION.md) |
-| Chuẩn bị các tệp ngoài repository | [docs/assets.md](docs/assets.md) |
+| Chuẩn bị các file ngoài repository | [docs/assets.md](docs/assets.md) |
 | Chuẩn bị tập dữ liệu | [data/README.md](data/README.md) |
 | Xem kết quả thực nghiệm | [results/README.md](results/README.md) |
 | Tìm hiểu các mô hình | [docs/models.md](docs/models.md) |
@@ -254,7 +254,7 @@ Các bài báo và kiến trúc liên quan khác được ghi nhận trong [tài
 |---|---|
 | Báo thiếu checkpoint, parser hoặc tệp WBAL | Kiểm tra các biến môi trường, đường dẫn thật và chạy lại `scripts/check_assets.py` |
 | Báo sai mã SHA256 hoặc không đúng phiên bản mã parser | Dùng lại đúng tệp được cấp phép; **không tắt kiểm tra tính toàn vẹn** |
-| Không chạy đúng phiên bản Python/thư viện | Kiểm tra môi trường Python 3.10.20 và [hướng dẫn môi trường](docs/environment.md) |
+| Không chạy đúng phiên bản Python/thư viện | Kiểm tra môi trường Python 3.10.20 và [hướng dẫn cài đặt môi trường](docs/environment.md) |
 | CUDA không khả dụng hoặc thiếu bộ nhớ GPU | Đối chiếu môi trường đã kiểm thử; chạy CPU chưa được xác minh; không tự ý đổi kích thước đầu vào hoặc trọng số |
 | Đường dẫn xuất kết quả bị trùng hoặc không hợp lệ | Chọn thư mục mới bên trong `WRINKLE_RUNTIME_ROOT` |
 
