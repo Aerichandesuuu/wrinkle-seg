@@ -125,7 +125,7 @@ def main() -> None:
     if uploaded is None:
         st.session_state.pop("analysis", None)
         st.session_state.pop("input_token", None)
-        st.subheader("Bước 2 — Phân tích")
+        st.subheader("Phân tích")
         st.button("Phân tích ảnh", type="primary", disabled=True)
         st.caption("Chọn ảnh để bật nút phân tích.")
         return
